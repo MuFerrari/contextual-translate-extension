@@ -36,9 +36,9 @@
 
 **Contextual-Translate-Extension** is a browser extension for Chrome and Edge that redefines what it means to "translate" technical content on the web. While traditional tools convert word for word, this extension acts as a **linguistic intelligence orchestrator** — understanding domain, context, and technical level to deliver not just a translation, but a **real understanding** of what is being read
 
-### O problema que resolvemos
+### The problem we solved
 
-| Tradução Convencional | Murilo Ferrari Menezes |
+| Conventional Translation | My Extension |
 |---|---|
 | `hook` → "gancho" | `hook` → "Padrão do React para usar estado em componentes funcionais" |
 | `payload` → "carga útil" | `payload` → "Dados transmitidos no corpo de uma requisição HTTP" |
@@ -46,205 +46,218 @@
 
 ---
 
-## ✨ Funcionalidades
+## ✨ Features
 
-### 🧠 1. Tradução Semântica com Camada de Explicação
-> *Core Feature — o coração da extensão*
+### 🧠 1. Semantic Translation with Explanation Layer
+> *Core Feature — the heart of the extension*
 
-Mais do que traduzir, a extensão **explica o significado no contexto** em que o termo aparece.
+More than just translating, the extension **explains the meaning in the context** in which the term appears.
 
-**Como funciona:**
-1. Selecione ou passe o mouse sobre qualquer termo na página
-2. Um painel inteligente é exibido com:
-   - ✅ **Tradução** — a conversão linguística precisa
-   - 💡 **Explicação contextual** — o que o termo significa *neste* contexto específico
-   - 🔬 **Exemplo aplicado** — uso real em código, frase ou cenário
-   - 📊 **Nível técnico** — `Iniciante` / `Intermediário` / `Avançado`
+**How ​​it works:**
+1. Select or hover over any term on the page.
+2. A smart panel appears with:
+
+- ✅ **Translation** — accurate language conversion
+- 💡 **Contextual explanation** — what the term means *in this* specific context
+- 🔬 **Applied example** — real-world use in code, phrase, or scenario
+- 📊 **Technical level** — `Beginner` / `Intermediate` / `Advanced` 
 
 ```
-Termo selecionado: "debounce"
+Selected term: "debounce"
 
-┌────────────────────────────────────────────────────┐
-│  🔤 Tradução: "debounce" (sem tradução direta)     
-│  💡 Contexto: Técnica de otimização em JS que      
-│     atrasa a execução de uma função até que o        
-│     usuário pare de disparar eventos.          
-│  🔬 Exemplo: useDebounce(search, 500ms)         
-│  📊 Nível: Intermediário                          
+┌───────────────────────────────────────────────────┐
+│ 🔤 Translation: "debounce" (no direct translation)
+│ 💡 Context: JS optimization technique that
+│ delays the execution of a function until the
+│ user stops firing events.
+│ 🔬 Example: useDebounce(search, 500ms) 
+│ 📊 Level: Intermediate 
 └────────────────────────────────────────────────────┘
 ```
 
 ---
 
-### 📚 2. Glossário Inteligente Adaptativo
-> *Memória de aprendizado personalizada*
+### 📚 2. Smart Adaptive Glossary
+> *Personalized Learning Memory*
 
-A extensão **aprende com você** ao longo do tempo, adaptando traduções com base no seu histórico e preferências.
+The extension **learns from you** over time, adapting translations based on your history and preferences.
 
-**Capacidades:**
-- 💾 **Salve termos** com suas próprias anotações e definições preferidas
-- 🏷️ **Glossários por domínio** — organize seu vocabulário por área (ex: Programação, Medicina, Finanças, Jurídico)
-- 🔁 **Traduções preferidas** — defina como *você* quer que um termo seja traduzido
-- 🤖 **Sugestões automáticas** — a extensão sugere termos relevantes com base nos sites que você navega
-- 📤 **Exportação** — exporte seu glossário em `.JSON` ou `.CSV` para uso externo
+**Capabilities:**
+- 💾 **Save terms** with your own notes and preferred definitions
+- 🏷️ **Glossaries by domain** — organize your vocabulary by area (e.g., Programming, Medicine, Finance, Law)
+- 🔁 **Preferred translations** — define how *you* want a term to be translated
+- 🤖 **Automatic suggestions** — the extension suggests relevant terms based on the websites you browse
+- 📤 **Export** — export your glossary in `.JSON` or `.CSV` for external use
 
 > **Insight estratégico:** Quanto mais você usa, mais a extensão se torna sua. O glossário personalizado é seu diferencial permanente.
 
 ---
 
-### ⚙️ 3. Multi-Motor com Roteamento Inteligente
-> *O orquestrador por baixo do capô*
+**Strategic insight:** The more you use it, the more the extension becomes yours. The personalized glossary is your permanent differentiator.
 
-A extensão integra múltiplos motores de tradução e decide automaticamente qual usar — equilibrando velocidade, custo e profundidade.
+The extension integrates multiple translation engines and automatically decides which one to use — balancing speed, cost, and depth.
 
-| Motor | Uso ideal | Quando é acionado |
+| Engine | Ideal Use | When it's Triggered |
+
 |---|---|---|
-| 🟦 **Google Translate** | Textos simples e rápidos | Conteúdo geral, alta velocidade |
-| 🟪 **DeepL** | Precisão linguística elevada | Textos formais, documentação |
-| 🟩 **OpenAI (GPT)** | Contexto técnico e explicação | Termos especializados, código, jargões |
 
-**Comportamento automático:**
+| 🟦 **Google Translate** | Simple and fast texts | General content, high speed |
+
+| 🟪 **DeepL** | High linguistic accuracy | Formal texts, documentation |
+
+| 🟩 **OpenAI (GPT)** | Technical context and explanation | Specialized terms, code, jargon |
+
+**Automatic Behavior:**
 ```
-Texto detectado
-     │
-     ├── Simples / cotidiano  ──→  Google (velocidade)
-     ├── Formal / literário   ──→  DeepL (qualidade)
-     └── Técnico / código     ──→  OpenAI (inteligência)
+Text Detected
+│
+
+├── Simple / everyday ──→ Google (speed)
+├── Formal / literary ──→ DeepL (quality)
+└── Technical / code ──→ OpenAI (intelligence)
 ```
 
-O usuário também pode **alternar manualmente** o motor preferido a qualquer momento nas configurações.
+The user can also **manually switch** their preferred engine at any time in the settings.
 
 ---
 
-## 🏗️ Arquitetura & Tecnologias
+## 🏗️ Architecture & Technologies
 
-> *As tecnologias definitivas serão definidas durante a fase de especificação técnica. As sugestões abaixo refletem o stack recomendado para o escopo do projeto.*
+> *The final technologies will be defined during the technical specification phase. The suggestions below reflect the recommended stack for the project scope.*
 
-### Stack Sugerido
+### Suggested Stack
 
 ```
-📦 Extensão (Frontend)
-├── TypeScript          — tipagem segura e manutenibilidade
-├── React + Vite        — UI do painel de tradução
-├── Tailwind CSS        — estilização rápida e consistente
+📦 Extension (Frontend)
+├── TypeScript — safe typing and maintainability
+├── React + Vite — Translation panel UI
+├── Tailwind CSS — fast and consistent styling
 └── Chrome Extensions Manifest V3
 
-🔌 Integrações de API
-├── OpenAI API          — tradução contextual e explicações
-├── DeepL API           — tradução de alta qualidade
-└── Google Cloud Translation API — tradução de alta velocidade
+🔌 API Integrations
+├── OpenAI API — contextual translation and explanations
+├── DeepL API — high-quality translation
+└── Google Cloud Translation API — high-speed translation
 
-🗄️ Armazenamento
-├── chrome.storage.sync — glossário sincronizado entre dispositivos
-└── IndexedDB           — histórico e cache local
+🗄️ Storage
+├── chrome.storage.sync — glossary synchronized across devices
+└── IndexedDB — history and local cache
 
 🔧 Tooling
-├── ESLint + Prettier   — qualidade de código
-├── Vitest              — testes unitários
-└── Webpack / Vite      — bundling da extensão
-```
+├── ESLint + Prettier — code quality
+├── Vitest — unit testing
+└── Webpack / Vite — extension bundling
+
 
 ---
 
-## 📦 Pré-requisitos
+## 📦 Prerequisites
 
-Antes de instalar ou contribuir com o projeto, certifique-se de ter:
+Before installing or contributing to the project, make sure you have:
 
-- **Navegador compatível:**
-  - Google Chrome versão `114+`
-  - Microsoft Edge versão `114+` (baseado em Chromium)
-- **Para desenvolvimento:**
-  - [Node.js](https://nodejs.org/) `v18+`
-  - [npm](https://www.npmjs.com/) `v9+` ou [pnpm](https://pnpm.io/) `v8+`
-  - **Chaves de API** dos serviços utilizados (OpenAI, DeepL, Google Cloud)
+- **Compatible Browser:**
 
----
+- Google Chrome version `114+`
 
-## 🚀 Instalação
+- Microsoft Edge version `114+` (Chromium-based)
+- **For development:**
 
-### Opção A — Instalação para Usuário Final (em breve)
+- [Node.js](https://nodejs.org/) `v18+`
 
-> A extensão será publicada na Chrome Web Store e na Microsoft Edge Add-ons. Quando disponível:
+- [npm](https://www.npmjs.com/) `v9+` or [pnpm](https://pnpm.io/) `v8+`
 
-1. Acesse a loja da extensão pelo link no topo deste README
-2. Clique em **"Adicionar ao Chrome"** ou **"Obter"** no Edge
-3. Confirme as permissões solicitadas
-4. O ícone da extensão aparecerá na barra de ferramentas
+- **API Keys** of the services used (OpenAI, DeepL, Google Cloud)
 
 ---
 
-### Opção B — Build Local (para desenvolvedores)
+## 🚀 Installation
+
+### Option A — Installation for End Users (coming soon)
+
+> The extension will be published on the Chrome Web Store and Microsoft Edge Add-ons. When available:
+
+1. Access the extension store via the link at the top of this README
+2. Click on **"Add to Chrome"** or **"Get"** in Edge
+3. Confirm the requested permissions
+4. The extension icon will appear in the toolbar
+
+---
+
+Option B — Local Build (for developers)
 
 ```bash
-# 1. Clone o repositório
-git clone https://github.com/seu-usuario/murilo-ferrari-menezes.git
+# 1. Clone the repository
+git clone https://github.com/your-username/murilo-ferrari-menezes.git
 cd murilo-ferrari-menezes
 
-# 2. Instale as dependências
+# 2. Install the dependencies
 npm install
 
-# 3. Configure as variáveis de ambiente
+# 3. Configure the environment variables
 cp .env.example .env
-# Edite o arquivo .env com suas chaves de API
 
-# 4. Build de desenvolvimento
+# Edit the .env file with your API keys
+
+# 4. Development build
 npm run dev
 
-# 5. Build de produção
+# 5. Production build
 npm run build
 ```
 
-**Carregando no navegador (modo desenvolvedor):**
+**Loading in the browser (developer mode):**
 
 ```
 Chrome / Edge:
-1. Acesse chrome://extensions  (ou edge://extensions)
-2. Ative o "Modo do desenvolvedor" (canto superior direito)
-3. Clique em "Carregar sem compactação"
-4. Selecione a pasta /dist gerada pelo build
+1. Go to chrome://extensions (or edge://extensions)
+2. Enable "Developer mode" (top right corner)
+3. Click "Load uncompressed"
+4. Select the /dist folder generated by the build
 ```
 
 ---
 
-## 🧭 Como Usar
+## 🧭 How to Use
 
-### Tradução rápida de um termo
+### Quick translation of a term
 
-1. Navegue até qualquer página em idioma estrangeiro
-2. **Selecione** o texto ou **passe o mouse** sobre um termo
-3. O painel de tradução aparecerá automaticamente
-4. Explore as abas: **Tradução**, **Contexto**, **Exemplos**
+1. Navigate to any page in a foreign language
+2. **Select** the text or **hover your mouse** over a term
+3. The translation panel will appear automatically
+4. Explore the tabs: **Translation**, **Context**, **Examples**
 
-### Salvando um termo no Glossário
+### Saving a Term in the Glossary
 
-1. No painel de tradução, clique em **"Salvar no Glossário"**
-2. Escolha o domínio (ex: `Programação`)
-3. Adicione anotações opcionais
-4. O termo ficará disponível em **Extensão → Meu Glossário**
+1. In the translation panel, click on **"Save to Glossary"**
+2. Choose the domain (e.g., `Programming`)
+3. Add optional annotations
+4. The term will be available in **Extension → My Glossary**
 
-### Configurando o motor de tradução
+### Configuring the Translation Engine
 
-1. Clique no ícone da extensão na barra de ferramentas
-2. Acesse **Configurações → Motores de Tradução**
-3. Defina o motor padrão ou ative o **Roteamento Automático**
+1. Click on the extension icon in the toolbar
+2. Access **Settings → Translation Engines**
+3. Set the default engine or enable **Automatic Routing**
 
 ---
 
-## 👥 Perfis de Usuário
+## 👥 User Profiles
 
-A extensão foi desenhada para três perfis principais:
+The extension is designed for three main profiles:
 
-### 👨‍💻 Desenvolvedor de Software
-**Dor:** Documentações técnicas em inglês com jargões de frameworks, bibliotecas e padrões de arquitetura.
-**Caso de uso:** Lendo a documentação do React, seleciona `useCallback` e recebe não apenas a tradução, mas uma explicação de quando e por que usar o hook com exemplos de código.
+### 👨‍💻 Software Developer
+**Pain Point:** Technical documentation in English with jargon related to frameworks, libraries, and architectural patterns.
+**Use Case:** Reading React documentation, selecting `useCallback` results in receiving not only a translation but also an explanation of when and why to use the hook, along with code examples.
 
-### 🎓 Estudante / Pesquisador
-**Dor:** Artigos acadêmicos em inglês com terminologia científica densa.
-**Caso de uso:** Lendo um paper de Machine Learning, seleciona `gradient descent` e recebe explicação contextualizada ao nível do texto lido (básico vs. avançado).
+### 🎓 Student / Researcher
+**Pain Point:** Academic articles in English with dense scientific terminology.
 
-### 🏢 Profissional de Negócios
-**Dor:** Relatórios corporativos, contratos e comunicações internacionais com termos jurídicos e financeiros.
-**Caso de uso:** Revisando um contrato em inglês, seleciona `indemnification clause` e recebe tradução jurídica precisa com nota sobre implicações práticas.
+**Use Case:** Reading a Machine Learning paper, selecting `gradient descent` results in receiving a contextualized explanation at the level of the text read (basic vs. advanced).
+
+### 🏢 Business Professional
+**Pain Point:** Corporate reports, contracts, and international communications with legal and financial terms.
+
+**Use Case:** Reviewing a contract in English, selecting `indemnification clause` results in receiving an accurate legal translation with a note on practical implications.
 
 ---
 
@@ -252,53 +265,64 @@ A extensão foi desenhada para três perfis principais:
 
 ```
 v0.1 — MVP
- ✅ Tradução básica via seleção de texto
- ✅ Integração com um motor (OpenAI)
- ✅ Painel popup com tradução + explicação
 
-v0.2 — Glossário
- 🔲 Salvar e organizar termos por domínio
- 🔲 Exportação de glossário (JSON/CSV)
- 🔲 Sincronização entre dispositivos
+✅ Basic translation via text selection
 
-v0.3 — Multi-Motor
- 🔲 Integração DeepL e Google Translate
- 🔲 Roteamento automático por tipo de conteúdo
- 🔲 Seleção manual de motor por usuário
+✅ Integration with an engine (OpenAI)
 
-v1.0 — Lançamento Público
- 🔲 Publicação na Chrome Web Store
- 🔲 Publicação na Edge Add-ons Store
- 🔲 Onboarding interativo para novos usuários
- 🔲 Suporte a múltiplos idiomas de destino
-```
+✅ Popup panel with translation + explanation
 
----
+v0.2 — Glossary
 
-## 🤝 Contribuindo
+🔲 Save and organize terms by domain
+🔲 Glossary export (JSON/CSV)
 
-Contribuições são bem-vindas! Para contribuir:
+🔲 Synchronization between devices
 
-1. Faça um **fork** do projeto
-2. Crie uma branch para sua feature: `git checkout -b feature/minha-feature`
-3. Faça commit das suas alterações: `git commit -m 'feat: adiciona minha feature'`
-4. Faça push para a branch: `git push origin feature/minha-feature`
-5. Abra um **Pull Request**
+v0.3 — Multi-Engine
 
-> Por favor, leia o arquivo [CONTRIBUTING.md](./CONTRIBUTING.md) antes de contribuir.
+🔲 DeepL and Google Translate integration
+
+🔲 Automatic routing by content type
+🔲 Manual engine selection per user
+
+v1.0 — Public Release
+
+🔲 Publication on the Chrome Web Store
+
+🔲 Publication on the Edge Add-ons Store
+
+🔲 Interactive onboarding for new users
+
+🔲 Support for multiple target languages
+
 
 ---
 
-## 📄 Licença
+## 🤝 Contributing
 
-Este projeto está licenciado sob a **MIT License** — veja o arquivo [LICENSE](./LICENSE) para detalhes.
+Contributions are welcome! To contribute:
+
+1. **Fork** the project
+2. Create a branch for your feature: `git checkout -b feature/my-feature`
+3. Commit your changes: `git commit -m 'feat: adds my feature'`
+4. Push to the branch: `git push origin feature/my-feature`
+5. Open a **Pull Request**
+
+> Please read the [CONTRIBUTING.md](./CONTRIBUTING.md) file before contributing.
+
+---
+
+## 📄 License
+
+This project is licensed under the **MIT License** — see the [LICENSE](./LICENSE) file for details.
 
 ---
 
 <div align="center">
 
-Feito com 🧠 e ☕ por **Murilo Ferrari Menezes**
+Made with 🧠 and ☕ by **Murilo Ferrari Menezes**
 
-*"Não traduzimos palavras. Traduzimos entendimento."*
+*"We don't translate words. We translate understanding."*
 
 </div>
