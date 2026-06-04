@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/logo_translator.png" alt="My Extension" width="150"/>
+  <img src="docs/logo_translator.png" alt="contextual-translate-extension" width="150"/>
 
 
 <h1 align="center">My Extension</h1>
